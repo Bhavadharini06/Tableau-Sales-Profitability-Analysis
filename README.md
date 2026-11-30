@@ -23,7 +23,7 @@ An interactive Tableau dashboard built to analyze sales performance and profitab
 
 ## Dashboard Preview
 
-[View Dashboard on Tableau Public](https://public.tableau.com:9443/views/SalesProfitabilityAnalysis_17920605127670/Dashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View Dashboard on Tableau Public](https://public.tableau.com/views/SalesProfitabilityAnalysis_17920605127670/Dashboard)
 
 ## Objective
 
